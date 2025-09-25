@@ -1,0 +1,1 @@
+k create -f p_24_pod_hazelcast.yaml
